@@ -1,0 +1,290 @@
+[
+  {
+    "track_id": 3,
+    "detect_time": "2026-03-26 16:48:45",
+    "frame_num": 91,
+    "center": [
+      635.7901000976562,
+      545.7283325195312
+    ],
+    "stay_time": 3.0,
+    "enter_frame": 1,
+    "enter_time_str": "2026-03-26 16:48:08"
+  },
+  {
+    "track_id": 2,
+    "detect_time": "2026-03-26 16:48:45",
+    "frame_num": 92,
+    "center": [
+      851.7716064453125,
+      484.0712585449219
+    ],
+    "stay_time": 3.0,
+    "enter_frame": 2,
+    "enter_time_str": "2026-03-26 16:48:09"
+  },
+  {
+    "track_id": 13,
+    "detect_time": "2026-03-26 16:48:46",
+    "frame_num": 93,
+    "center": [
+      607.6537475585938,
+      446.22857666015625
+    ],
+    "stay_time": 3.0,
+    "enter_frame": 3,
+    "enter_time_str": "2026-03-26 16:48:09"
+  },
+  {
+    "track_id": 12,
+    "detect_time": "2026-03-26 16:48:46",
+    "frame_num": 93,
+    "center": [
+      566.9571533203125,
+      335.833740234375
+    ],
+    "stay_time": 3.0,
+    "enter_frame": 3,
+    "enter_time_str": "2026-03-26 16:48:09"
+  },
+  {
+    "track_id": 15,
+    "detect_time": "2026-03-26 16:48:47",
+    "frame_num": 97,
+    "center": [
+      842.3443603515625,
+      331.9311218261719
+    ],
+    "stay_time": 3.0,
+    "enter_frame": 7,
+    "enter_time_str": "2026-03-26 16:48:11"
+  },
+  {
+    "track_id": 16,
+    "detect_time": "2026-03-26 16:48:49",
+    "frame_num": 102,
+    "center": [
+      517.2017822265625,
+      413.37689208984375
+    ],
+    "stay_time": 3.0,
+    "enter_frame": 12,
+    "enter_time_str": "2026-03-26 16:48:13"
+  },
+  {
+    "track_id": 17,
+    "detect_time": "2026-03-26 16:48:49",
+    "frame_num": 103,
+    "center": [
+      1042.6187744140625,
+      634.2763671875
+    ],
+    "stay_time": 3.0,
+    "enter_frame": 13,
+    "enter_time_str": "2026-03-26 16:48:13"
+  },
+  {
+    "track_id": 19,
+    "detect_time": "2026-03-26 16:48:51",
+    "frame_num": 107,
+    "center": [
+      573.338134765625,
+      342.483642578125
+    ],
+    "stay_time": 3.0,
+    "enter_frame": 17,
+    "enter_time_str": "2026-03-26 16:48:15"
+  },
+  {
+    "track_id": 11,
+    "detect_time": "2026-03-26 16:48:54",
+    "frame_num": 115,
+    "center": [
+      795.9534912109375,
+      581.4412841796875
+    ],
+    "stay_time": 3.0,
+    "enter_frame": 25,
+    "enter_time_str": "2026-03-26 16:48:22"
+  },
+  {
+    "track_id": 6,
+    "detect_time": "2026-03-26 16:49:06",
+    "frame_num": 144,
+    "center": [
+      621.05224609375,
+      351.038818359375
+    ],
+    "stay_time": 3.0,
+    "enter_frame": 54,
+    "enter_time_str": "2026-03-26 16:48:29"
+  },
+  {
+    "track_id": 9,
+    "detect_time": "2026-03-26 16:49:20",
+    "frame_num": 180,
+    "center": [
+      593.4701538085938,
+      445.67559814453125
+    ],
+    "stay_time": 3.0,
+    "enter_frame": 90,
+    "enter_time_str": "2026-03-26 16:48:44"
+  },
+  {
+    "track_id": 26,
+    "detect_time": "2026-03-26 16:49:29",
+    "frame_num": 204,
+    "center": [
+      647.4290771484375,
+      330.73614501953125
+    ],
+    "stay_time": 3.0,
+    "enter_frame": 114,
+    "enter_time_str": "2026-03-26 16:48:54"
+  },
+  {
+    "track_id": 18,
+    "detect_time": "2026-03-26 16:49:31",
+    "frame_num": 209,
+    "center": [
+      514.1947631835938,
+      391.4080810546875
+    ],
+    "stay_time": 3.0,
+    "enter_frame": 119,
+    "enter_time_str": "2026-03-26 16:48:56"
+  },
+  {
+    "track_id": 31,
+    "detect_time": "2026-03-26 16:49:43",
+    "frame_num": 241,
+    "center": [
+      786.509765625,
+      420.0189208984375
+    ],
+    "stay_time": 3.0,
+    "enter_frame": 151,
+    "enter_time_str": "2026-03-26 16:49:09"
+  },
+  {
+    "track_id": 27,
+    "detect_time": "2026-03-26 16:49:55",
+    "frame_num": 270,
+    "center": [
+      836.638916015625,
+      462.77874755859375
+    ],
+    "stay_time": 3.0,
+    "enter_frame": 180,
+    "enter_time_str": "2026-03-26 16:49:29"
+  },
+  {
+    "track_id": 35,
+    "detect_time": "2026-03-26 16:49:59",
+    "frame_num": 282,
+    "center": [
+      501.23968505859375,
+      421.6459655761719
+    ],
+    "stay_time": 3.0,
+    "enter_frame": 192,
+    "enter_time_str": "2026-03-26 16:49:25"
+  },
+  {
+    "track_id": 38,
+    "detect_time": "2026-03-26 16:50:06",
+    "frame_num": 300,
+    "center": [
+      793.824462890625,
+      448.9450988769531
+    ],
+    "stay_time": 3.0,
+    "enter_frame": 210,
+    "enter_time_str": "2026-03-26 16:49:32"
+  },
+  {
+    "track_id": 39,
+    "detect_time": "2026-03-26 16:50:13",
+    "frame_num": 316,
+    "center": [
+      603.3148193359375,
+      539.792724609375
+    ],
+    "stay_time": 3.0,
+    "enter_frame": 226,
+    "enter_time_str": "2026-03-26 16:49:38"
+  },
+  {
+    "track_id": 42,
+    "detect_time": "2026-03-26 16:50:19",
+    "frame_num": 332,
+    "center": [
+      894.7203979492188,
+      678.7802124023438
+    ],
+    "stay_time": 3.0,
+    "enter_frame": 242,
+    "enter_time_str": "2026-03-26 16:49:44"
+  },
+  {
+    "track_id": 43,
+    "detect_time": "2026-03-26 16:50:28",
+    "frame_num": 355,
+    "center": [
+      769.489013671875,
+      541.701171875
+    ],
+    "stay_time": 3.0,
+    "enter_frame": 265,
+    "enter_time_str": "2026-03-26 16:49:53"
+  },
+  {
+    "track_id": 48,
+    "detect_time": "2026-03-26 16:50:37",
+    "frame_num": 383,
+    "center": [
+      564.6209106445312,
+      353.67010498046875
+    ],
+    "stay_time": 3.0,
+    "enter_frame": 293,
+    "enter_time_str": "2026-03-26 16:50:05"
+  },
+  {
+    "track_id": 34,
+    "detect_time": "2026-03-26 16:50:44",
+    "frame_num": 401,
+    "center": [
+      510.8519287109375,
+      420.4508972167969
+    ],
+    "stay_time": 3.0,
+    "enter_frame": 311,
+    "enter_time_str": "2026-03-26 16:50:11"
+  },
+  {
+    "track_id": 52,
+    "detect_time": "2026-03-26 16:50:48",
+    "frame_num": 411,
+    "center": [
+      604.2294921875,
+      475.789794921875
+    ],
+    "stay_time": 3.0,
+    "enter_frame": 321,
+    "enter_time_str": "2026-03-26 16:50:15"
+  },
+  {
+    "track_id": 53,
+    "detect_time": "2026-03-26 16:50:50",
+    "frame_num": 417,
+    "center": [
+      796.7078247070312,
+      437.75946044921875
+    ],
+    "stay_time": 3.0,
+    "enter_frame": 327,
+    "enter_time_str": "2026-03-26 16:50:17"
+  }
+]

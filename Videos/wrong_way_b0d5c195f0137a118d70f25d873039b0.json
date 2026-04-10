@@ -1,0 +1,32 @@
+[
+  {
+    "track_id": 51,
+    "frame_num": 21,
+    "detect_time": "2026-03-26 15:52:44",
+    "center": [
+      412.9000244140625,
+      340.8284606933594
+    ],
+    "dx": 41.67449951171875,
+    "dy": -3.648040771484375,
+    "speed": 45.32,
+    "lane_name": "车道1",
+    "allowed_direction": "top_to_bottom",
+    "consecutive_frames": 3
+  },
+  {
+    "track_id": 70,
+    "frame_num": 88,
+    "detect_time": "2026-03-26 15:53:39",
+    "center": [
+      806.7901611328125,
+      550.0418701171875
+    ],
+    "dx": 20.95849609375,
+    "dy": 6.55364990234375,
+    "speed": 27.51,
+    "lane_name": "车道2",
+    "allowed_direction": "bottom_to_top",
+    "consecutive_frames": 3
+  }
+]

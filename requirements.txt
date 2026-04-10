@@ -1,0 +1,10 @@
+opencv-python-headless>=4.10
+numpy>=2.0
+streamlit>=1.41.0                # 最新版支持 numpy 2.x
+ultralytics>=8.3.0               # 新版本已兼容 numpy 2.x
+pillow>=10.4.0
+pafy==0.5.5
+yt-dlp>=2024.8.6
+pytube>=15.0.0
+torch>=2.5.0
+torchvision>=0.20.0

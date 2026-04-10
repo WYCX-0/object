@@ -1,0 +1,408 @@
+[
+  {
+    "track_id": 6,
+    "frame_num": 4,
+    "detect_time": "2026-03-26 16:48:10",
+    "center": [
+      772.1231689453125,
+      420.58087158203125
+    ],
+    "angle": 295.7,
+    "speed": 69.97,
+    "lane_name": "车道1",
+    "allowed_direction": "top_to_bottom",
+    "consecutive_frames": 3
+  },
+  {
+    "track_id": 2,
+    "frame_num": 6,
+    "detect_time": "2026-03-26 16:48:10",
+    "center": [
+      735.9041748046875,
+      387.42730712890625
+    ],
+    "angle": 141.1,
+    "speed": 98.93,
+    "lane_name": "车道1",
+    "allowed_direction": "top_to_bottom",
+    "consecutive_frames": 3
+  },
+  {
+    "track_id": 3,
+    "frame_num": 8,
+    "detect_time": "2026-03-26 16:48:11",
+    "center": [
+      1054.4869384765625,
+      422.81085205078125
+    ],
+    "angle": 190.5,
+    "speed": 19.78,
+    "lane_name": "车道2",
+    "allowed_direction": "bottom_to_top",
+    "consecutive_frames": 3
+  },
+  {
+    "track_id": 12,
+    "frame_num": 10,
+    "detect_time": "2026-03-26 16:48:12",
+    "center": [
+      860.2633056640625,
+      496.7545166015625
+    ],
+    "angle": 354.3,
+    "speed": 102.19,
+    "lane_name": "车道1",
+    "allowed_direction": "top_to_bottom",
+    "consecutive_frames": 3
+  },
+  {
+    "track_id": 16,
+    "frame_num": 13,
+    "detect_time": "2026-03-26 16:48:13",
+    "center": [
+      779.2595825195312,
+      429.85552978515625
+    ],
+    "angle": 41.9,
+    "speed": 80.9,
+    "lane_name": "车道1",
+    "allowed_direction": "top_to_bottom",
+    "consecutive_frames": 3
+  },
+  {
+    "track_id": 17,
+    "frame_num": 17,
+    "detect_time": "2026-03-26 16:48:15",
+    "center": [
+      868.4491577148438,
+      504.068603515625
+    ],
+    "angle": 342.4,
+    "speed": 97.36,
+    "lane_name": "车道1",
+    "allowed_direction": "top_to_bottom",
+    "consecutive_frames": 3
+  },
+  {
+    "track_id": 13,
+    "frame_num": 29,
+    "detect_time": "2026-03-26 16:48:19",
+    "center": [
+      756.0233154296875,
+      406.684326171875
+    ],
+    "angle": 224.1,
+    "speed": 51.15,
+    "lane_name": "车道1",
+    "allowed_direction": "top_to_bottom",
+    "consecutive_frames": 3
+  },
+  {
+    "track_id": 19,
+    "frame_num": 30,
+    "detect_time": "2026-03-26 16:48:20",
+    "center": [
+      1023.3612670898438,
+      418.5159606933594
+    ],
+    "angle": 200.3,
+    "speed": 12.71,
+    "lane_name": "车道2",
+    "allowed_direction": "bottom_to_top",
+    "consecutive_frames": 3
+  },
+  {
+    "track_id": 15,
+    "frame_num": 78,
+    "detect_time": "2026-03-26 16:48:40",
+    "center": [
+      787.09326171875,
+      432.56903076171875
+    ],
+    "angle": 42.0,
+    "speed": 63.15,
+    "lane_name": "车道1",
+    "allowed_direction": "top_to_bottom",
+    "consecutive_frames": 3
+  },
+  {
+    "track_id": 11,
+    "frame_num": 84,
+    "detect_time": "2026-03-26 16:48:42",
+    "center": [
+      745.8115234375,
+      394.91485595703125
+    ],
+    "angle": 221.1,
+    "speed": 61.24,
+    "lane_name": "车道1",
+    "allowed_direction": "top_to_bottom",
+    "consecutive_frames": 3
+  },
+  {
+    "track_id": 18,
+    "frame_num": 92,
+    "detect_time": "2026-03-26 16:48:45",
+    "center": [
+      933.9620361328125,
+      362.61944580078125
+    ],
+    "angle": 189.1,
+    "speed": 7.31,
+    "lane_name": "车道2",
+    "allowed_direction": "bottom_to_top",
+    "consecutive_frames": 3
+  },
+  {
+    "track_id": 9,
+    "frame_num": 117,
+    "detect_time": "2026-03-26 16:48:55",
+    "center": [
+      710.1246948242188,
+      369.13409423828125
+    ],
+    "angle": 33.2,
+    "speed": 64.37,
+    "lane_name": "车道1",
+    "allowed_direction": "top_to_bottom",
+    "consecutive_frames": 3
+  },
+  {
+    "track_id": 26,
+    "frame_num": 120,
+    "detect_time": "2026-03-26 16:48:56",
+    "center": [
+      1105.575927734375,
+      446.80706787109375
+    ],
+    "angle": 194.8,
+    "speed": 20.23,
+    "lane_name": "车道2",
+    "allowed_direction": "bottom_to_top",
+    "consecutive_frames": 3
+  },
+  {
+    "track_id": 27,
+    "frame_num": 131,
+    "detect_time": "2026-03-26 16:49:01",
+    "center": [
+      1095.3072509765625,
+      437.4752502441406
+    ],
+    "angle": 205.4,
+    "speed": 35.14,
+    "lane_name": "车道2",
+    "allowed_direction": "bottom_to_top",
+    "consecutive_frames": 3
+  },
+  {
+    "track_id": 28,
+    "frame_num": 148,
+    "detect_time": "2026-03-26 16:49:07",
+    "center": [
+      974.27294921875,
+      589.7694091796875
+    ],
+    "angle": 37.2,
+    "speed": 7.26,
+    "lane_name": "车道1",
+    "allowed_direction": "top_to_bottom",
+    "consecutive_frames": 3
+  },
+  {
+    "track_id": 31,
+    "frame_num": 189,
+    "detect_time": "2026-03-26 16:49:23",
+    "center": [
+      731.2218017578125,
+      384.0024108886719
+    ],
+    "angle": 326.1,
+    "speed": 62.03,
+    "lane_name": "车道1",
+    "allowed_direction": "top_to_bottom",
+    "consecutive_frames": 3
+  },
+  {
+    "track_id": 35,
+    "frame_num": 223,
+    "detect_time": "2026-03-26 16:49:37",
+    "center": [
+      709.6071166992188,
+      373.39141845703125
+    ],
+    "angle": 330.9,
+    "speed": 48.53,
+    "lane_name": "车道1",
+    "allowed_direction": "top_to_bottom",
+    "consecutive_frames": 3
+  },
+  {
+    "track_id": 38,
+    "frame_num": 279,
+    "detect_time": "2026-03-26 16:49:58",
+    "center": [
+      717.1748046875,
+      378.6683044433594
+    ],
+    "angle": 220.9,
+    "speed": 54.6,
+    "lane_name": "车道1",
+    "allowed_direction": "top_to_bottom",
+    "consecutive_frames": 3
+  },
+  {
+    "track_id": 34,
+    "frame_num": 279,
+    "detect_time": "2026-03-26 16:49:58",
+    "center": [
+      1159.020751953125,
+      474.5426025390625
+    ],
+    "angle": 198.4,
+    "speed": 12.57,
+    "lane_name": "车道2",
+    "allowed_direction": "bottom_to_top",
+    "consecutive_frames": 3
+  },
+  {
+    "track_id": 43,
+    "frame_num": 308,
+    "detect_time": "2026-03-26 16:50:09",
+    "center": [
+      749.9869995117188,
+      410.3372802734375
+    ],
+    "angle": 341.4,
+    "speed": 70.68,
+    "lane_name": "车道1",
+    "allowed_direction": "top_to_bottom",
+    "consecutive_frames": 3
+  },
+  {
+    "track_id": 47,
+    "frame_num": 309,
+    "detect_time": "2026-03-26 16:50:10",
+    "center": [
+      971.756591796875,
+      433.1801452636719
+    ],
+    "angle": 223.2,
+    "speed": 4.97,
+    "lane_name": "车道2",
+    "allowed_direction": "bottom_to_top",
+    "consecutive_frames": 3
+  },
+  {
+    "track_id": 44,
+    "frame_num": 321,
+    "detect_time": "2026-03-26 16:50:15",
+    "center": [
+      695.8414306640625,
+      378.299072265625
+    ],
+    "angle": 327.0,
+    "speed": 46.83,
+    "lane_name": "车道1",
+    "allowed_direction": "top_to_bottom",
+    "consecutive_frames": 3
+  },
+  {
+    "track_id": 48,
+    "frame_num": 336,
+    "detect_time": "2026-03-26 16:50:21",
+    "center": [
+      1097.36181640625,
+      434.94036865234375
+    ],
+    "angle": 199.0,
+    "speed": 62.43,
+    "lane_name": "车道2",
+    "allowed_direction": "bottom_to_top",
+    "consecutive_frames": 3
+  },
+  {
+    "track_id": 50,
+    "frame_num": 371,
+    "detect_time": "2026-03-26 16:50:33",
+    "center": [
+      1166.50439453125,
+      479.17877197265625
+    ],
+    "angle": 87.8,
+    "speed": 62.63,
+    "lane_name": "车道2",
+    "allowed_direction": "bottom_to_top",
+    "consecutive_frames": 3
+  },
+  {
+    "track_id": 57,
+    "frame_num": 375,
+    "detect_time": "2026-03-26 16:50:35",
+    "center": [
+      1078.755126953125,
+      446.5303039550781
+    ],
+    "angle": 38.8,
+    "speed": 73.65,
+    "lane_name": "车道2",
+    "allowed_direction": "bottom_to_top",
+    "consecutive_frames": 3
+  },
+  {
+    "track_id": 53,
+    "frame_num": 383,
+    "detect_time": "2026-03-26 16:50:37",
+    "center": [
+      738.4541015625,
+      392.8551940917969
+    ],
+    "angle": 27.4,
+    "speed": 44.59,
+    "lane_name": "车道1",
+    "allowed_direction": "top_to_bottom",
+    "consecutive_frames": 3
+  },
+  {
+    "track_id": 58,
+    "frame_num": 386,
+    "detect_time": "2026-03-26 16:50:38",
+    "center": [
+      703.1534423828125,
+      373.61065673828125
+    ],
+    "angle": 31.9,
+    "speed": 50.62,
+    "lane_name": "车道1",
+    "allowed_direction": "top_to_bottom",
+    "consecutive_frames": 3
+  },
+  {
+    "track_id": 52,
+    "frame_num": 388,
+    "detect_time": "2026-03-26 16:50:39",
+    "center": [
+      705.2362060546875,
+      373.482177734375
+    ],
+    "angle": 284.1,
+    "speed": 67.17,
+    "lane_name": "车道1",
+    "allowed_direction": "top_to_bottom",
+    "consecutive_frames": 3
+  },
+  {
+    "track_id": 59,
+    "frame_num": 407,
+    "detect_time": "2026-03-26 16:50:46",
+    "center": [
+      722.1953735351562,
+      385.79180908203125
+    ],
+    "angle": 30.2,
+    "speed": 53.15,
+    "lane_name": "车道1",
+    "allowed_direction": "top_to_bottom",
+    "consecutive_frames": 3
+  }
+]

@@ -1,0 +1,2 @@
+track_id,frame_num,detect_time,center,angle,speed,lane_name,allowed_direction,consecutive_frames
+2,1,2026-03-26 17:20:16,"(683.93603515625, 372.16943359375)",218.4,158.63,车道1,top_to_bottom,3
